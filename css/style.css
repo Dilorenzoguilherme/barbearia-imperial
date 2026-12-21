@@ -5,7 +5,8 @@
 }
 
 :root {
-    --preto: black;
+    --preto_escuro: black;
+    --preto: #151515;
     --dourado: #C6A15B;
     --off-white: #F5F1E8;
     --cinza: #777777;
@@ -18,7 +19,7 @@ body{
 }
 
 header{
-    background-color: var(--preto);
+    background-color: var(--preto_escuro);
     padding: 20px 8%;
 }
 
@@ -50,4 +51,9 @@ nav ul a{
 
 nav ul a:hover{
     color: var(--dourado);
+}
+
+#inicio{
+    padding: 50px 8%;
+    text-align: center;
 }
