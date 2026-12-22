@@ -61,7 +61,7 @@ nav ul a:hover{
 #inicio h1{
     font-size: 3rem;
     margin-bottom: 20px;
-    color: var(--off-white)
+    color: var(--off-white);
 }
 
 .descricao{
