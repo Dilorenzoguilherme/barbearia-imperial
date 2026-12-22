@@ -57,3 +57,21 @@ nav ul a:hover{
     padding: 50px 8%;
     text-align: center;
 }
+
+#inicio h1{
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: var(--off-white)
+}
+
+.descricao{
+    font-size: 1rem;
+    color: var(--cinza);
+    margin-bottom: 30px;
+}
+
+.slogan{
+    font-size: 1.5rem;
+    color: var(--dourado);
+    margin-bottom: 30px;
+}
