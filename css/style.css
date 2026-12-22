@@ -89,3 +89,22 @@ nav ul a:hover{
 #inicio a:hover{
     background-color: var(--off-white);
 }
+#sobre{
+    padding: 50px 8%;
+    text-align: center;
+}
+
+#sobre h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--off-white);
+}
+
+#sobre p{
+    font-size: 1rem;
+    color: var(--cinza);
+    
+    line-height: 1.5;
+    max-width: 800px;
+    margin: 0 auto;
+}
