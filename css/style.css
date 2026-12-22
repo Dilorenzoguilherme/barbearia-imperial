@@ -102,9 +102,45 @@ nav ul a:hover{
 
 #sobre p{
     font-size: 1rem;
-    color: var(--cinza);
-    
+    color: var(--cinza);   
     line-height: 1.5;
     max-width: 800px;
     margin: 0 auto;
+}
+
+#servicos{
+    padding: 50px 8%;
+    text-align: center;
+}
+
+#servicos h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--off-white);
+}
+
+.servicos-container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+#servicos article{
+    background-color: var(--preto_escuro);
+    padding: 20px;
+    border-radius: 5px;
+    width: 200px;
+}
+
+.servicos-container article h3{
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: var(--off-white);
+}
+
+.preco{
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: var(--dourado);
 }
