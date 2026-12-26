@@ -159,6 +159,17 @@ nav ul a:hover{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 20px;
-        
-   
+}
+
+.foto{
+    background-color: var(--preto_escuro);
+    border: 1px solid var(--dourado);
+    border-radius: 5px;
+    aspect-ratio: 4/3;
+    color: var(--cinza);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    
 }
