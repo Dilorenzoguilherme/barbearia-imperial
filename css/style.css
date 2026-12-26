@@ -144,3 +144,21 @@ nav ul a:hover{
     font-weight: bold;
     color: var(--dourado);
 }
+
+#galeria{
+    padding: 50px 8%;
+    text-align: center;
+}
+
+#galeria h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--off-white);
+}
+.galeria-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+        
+   
+}
