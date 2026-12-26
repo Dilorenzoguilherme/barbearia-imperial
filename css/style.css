@@ -188,3 +188,34 @@ nav ul a:hover{
     color: var(--cinza);
     margin-bottom: 20px;
 }
+
+#contato{
+    padding: 50px 8%;
+    text-align: center;
+}
+
+#contato h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--off-white);
+}
+
+#contato p{
+    line-height: 1.5;
+    color: var(--cinza);
+    margin-bottom: 20px;
+}
+
+#contato > a{
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: var(--dourado);
+    color: var(--preto);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: background-color 0.3s ease;
+}
+#contato > a:hover{
+    background-color: var(--off-white);
+}
