@@ -155,7 +155,7 @@ nav ul a:hover{
     margin-bottom: 20px;
     color: var(--off-white);
 }
-.galeria-container{
+.galeria-grid{
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 20px;
