@@ -170,6 +170,21 @@ nav ul a:hover{
     display: flex;
     justify-content: center;
     align-items: center;
+}
 
-    
+#localizacao{
+    padding: 50px 8%;
+    text-align: center;
+}
+
+#localizacao h2{
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: var(--off-white);
+}
+
+#localizacao p{
+    line-height: 1.5;
+    color: var(--cinza);
+    margin-bottom: 20px;
 }
