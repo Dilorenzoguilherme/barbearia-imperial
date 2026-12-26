@@ -227,3 +227,19 @@ footer{
     color: var(--cinza);
     font-size: 0.9rem;
 }
+
+@media (max-width: 768px) {
+    nav ul{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .servicos-container{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .galeria-grid{
+        grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    }
+}
