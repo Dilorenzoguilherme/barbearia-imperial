@@ -219,3 +219,11 @@ nav ul a:hover{
 #contato > a:hover{
     background-color: var(--off-white);
 }
+
+footer{
+    background-color: var(--preto_escuro);
+    padding: 30px 8%;
+    text-align: center;
+    color: var(--cinza);
+    font-size: 0.9rem;
+}
