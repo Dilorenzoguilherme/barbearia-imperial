@@ -15,6 +15,7 @@ Site institucional de página única para uma barbearia fictícia, criado como p
 - Menu hambúrguer em telas menores, que abre e fecha no clique
 - Ano do rodapé atualizado automaticamente com JavaScript
 - Botão do menu com nome acessível para leitores de tela
+- Foto de abertura e galeria com imagens de barbearia
 
 ## Como visualizar
 
@@ -29,3 +30,7 @@ Clone o repositório e abra o arquivo `index.html` no navegador, ou use a extens
 ## Autor
 
 Guilherme Di Lorenzo — [GitHub](https://github.com/Dilorenzoguilherme) · [LinkedIn](https://www.linkedin.com/in/guilherme-di-lorenzo-8a4210307/)
+
+## Créditos das fotos
+
+Fotos gratuitas do [Pexels](https://www.pexels.com/), de Dmitry Zvolskiy, Jose Ricardo Barraza Morachis, Pavel Danilyuk, izzet çakallı, cottonbro studio, Jonathan Cooper e Cláudio Emanuel.
