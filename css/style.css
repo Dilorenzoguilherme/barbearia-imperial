@@ -114,9 +114,6 @@ nav ul a:hover{
 #sobre{
     padding: 50px 8%;
     text-align: center;
-    background-image:  linear-gradient(rgba(21, 21, 21, 0.72), rgba(21, 21, 21, 0.72)), url('../assets/images/sobre.jpg');
-    background-size: cover;
-    background-position: center;    
 }
 
 #sobre h2{
@@ -135,10 +132,17 @@ nav ul a:hover{
 
 .sobre-conteudo {
     display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: 20px;
-   
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    text-align: left;   
+}
+
+
+.sobre-conteudo img {
+    width: 50%;
+    border-radius: 10px;
 }
 
 
