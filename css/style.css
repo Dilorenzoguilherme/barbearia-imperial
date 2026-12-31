@@ -280,6 +280,16 @@ footer{
     #inicio h1{
         font-size: 2rem;
     }
+
+    .sobre-conteudo {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .sobre-conteudo img {
+        width: 100%;
+       
+    }
     
     .slogan{
         font-size: 1.2rem;
